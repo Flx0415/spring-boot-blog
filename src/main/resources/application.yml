@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: mycloud
+server:
+  port: 9080
+  servlet:
+    context-path: /mycloud
